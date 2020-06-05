@@ -1,8 +1,11 @@
 # CoALa
-Paper implementation of Approximate Graph Laplacians for Multimodal Data Clustering.Here we are developing a python package to make everyone's life easy. 
+Here I am developing a python package implementing **CoALa**(<ins>Co</ins>nvex-combination of <ins>A</ins>pproximate <ins>L</ins>aplacians) to make everyone's life easy.
+Know more about CoALa [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjVr9TXhOjpAhWQXCsKHYHNDGMQFjABegQIARAB&url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fpubmed%2F31603770&usg=AOvVaw2WCVqw4fcaxMLQHn6ub7_b). 
 
 ## This Repository
 ```
+├── bin
+│   └── local_tests.py
 ├── coalapy
 │   ├── dfhandler.py
 │   ├── helpers
@@ -11,29 +14,33 @@ Paper implementation of Approximate Graph Laplacians for Multimodal Data Cluster
 │   │   ├── __init__.py
 │   │   └── utils.py
 │   ├── __init__.py
-│   ├── __init__.pyc
-│   ├── local_tests.py
 │   ├── matrices
 │   │   ├── getters.py
 │   │   ├── __init__.py
 │   │   ├── make_mat.py
-│   │   ├── __pycache__
-│   │   │   ├── getters.cpython-37.pyc
-│   │   │   ├── __init__.cpython-37.pyc
-│   │   │   ├── make_mat.cpython-37.pyc
-│   │   │   └── similarity_mat.cpython-37.pyc
 │   │   └── similarity_mat.py
-│   ├── modalities.py
-│   └── modalities.pyc
+│   └── modalities.py
+├── coalapy.egg-info
+│   ├── dependency_links.txt
+│   ├── PKG-INFO
+│   ├── SOURCES.txt
+│   └── top_level.txt
+├── LICENSE
 ├── main.py
+├── Pipfile
+├── Pipfile.lock
 ├── README.md
+├── requirements
+│   ├── dev.txt
+│   └── production.txt
 ├── resources
 │   └── PITCH.md
 ├── setup.py
-└── tests
-    └── test_coala.py
+├── tests
+│   └── test_coala.py
+└── tweak.py
 
-6 directories, 23 files
+8 directories, 27 files
 ```
 - **main.py:** A clean, step by step implementation of the algorithm. This script imports the package `src`.
 - **resources:** This directory contains related resources. 
