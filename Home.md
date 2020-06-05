@@ -116,7 +116,6 @@ Where D  is degree matrix and W is similarity matrix
 ## Notes
 
 - Code has been written considering that the raw modality table has nodes in columns and features in rows.
-- At the moment, all modalities are assigned equal weightage regardless of their varied relevance.
 - You don't need to touch anything except `main.py` (unless you're researching or eager to contribute). 
 - For getting results, just enlist the absolute paths of each modality in `path_list` list in `main.py`
 - You may also like to edit the values of variables- `k` (expected number of clusters) and `rank` (the rank of the laplacian) which have been given default values of 2 and 4 respectively.
