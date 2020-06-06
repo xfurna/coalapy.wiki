@@ -48,10 +48,10 @@ Know more about CoALa [here](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&sou
 - **coalapy:** This is the black box of the whole repository. While `main.py` implements the algorithm, all the processing is done by the scripts stored in this directory.
 - **coalapy/dfhandler.py:** This module has the classes and methods relevant to the data files. 
 - **coalapy/helpers/:** This collection of modules contains methods 1) for general house keeping 2) for general re-directions 3) of general utility. 
-- **coalapy/local_test.py:** Script tests changes done to non imported modules.
+- **bin/local_test.py:** Unit tests.
 - **coalapy/matrices/:** This collection of modules contains the methods relevant to matrix construction. 
 - **coalapy/modalities.py:** This module has the classes relevant to the modalities and their laplacian.
-
+- **tweak.py:** _Hidden_
 
 ## The algorithm
 
@@ -127,6 +127,10 @@ Where D  is degree matrix and W is similarity matrix
 
 - Script to parse csv files stored at a given directory
 - Optimal value of `r`
+- Resolve datafile constraints
+- Implement threading.
+- Fixing #7
+
 
 
 ### Contribution
